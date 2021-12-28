@@ -1,6 +1,6 @@
 # Welcome to the directum wiki!
 
-There's "Directum"'s test task implementation.
+There's "Directum"'s test task implementation (file _Task description.txt_).
 
 ## Requirements for build
 1. **NuGet** package manager
