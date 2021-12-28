@@ -22,3 +22,4 @@ There's "Directum"'s test task implementation.
 2. Run `TestTask1.exe --dbccfp "<JSON_CONFIG_FILE_PATH>"`
 3. Enter any command number from help to show command result
 
+[[https://github.com/SolodkovAlexander/directum/wiki/images/screenshot1.png|alt=help]]
