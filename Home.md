@@ -20,6 +20,10 @@ There's "Directum"'s test task implementation.
 ## Instruction for work
 1. Create JSON config file for connect to database
 2. Run `TestTask1.exe --dbccfp "<JSON_CONFIG_FILE_PATH>"`
-3. Enter any command number from help to show command result
+3. Enter any command number from help
 
-[[https://github.com/SolodkovAlexander/directum/wiki/images/screenshot1.png|alt=help]]
+[[https://github.com/SolodkovAlexander/directum/blob/TEST_TASK-1/wiki/images/screenshot1.png|alt=Help]]
+
+4.Show result
+
+[[https://github.com/SolodkovAlexander/directum/blob/TEST_TASK-1/wiki/images/screenshot2.png|alt=Help]]
